@@ -80,3 +80,6 @@ Modular structure supports future expansions like leaderboards, community drives
 
 Frontend: Next.js app hosted on AWS EC2 with Nginx reverse proxy
 Backend: Node.js API managed by PM2 for continuous operation
+
+📸 Dashboard Preview
+<p align="center"> <span style="display:inline-block; text-align:center; width:60%;"> <strong>🌿 GOG Dashboard</strong><br/> <img src="https://github.com/Bgtbala/GOG---Game-Of-Greens/blob/main/GOGScreenshots/gogDashboard.png?raw=true" alt="GOG Dashboard" width="100%"/> </span> </p>
